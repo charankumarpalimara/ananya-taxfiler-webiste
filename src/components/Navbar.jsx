@@ -62,8 +62,8 @@ export default function Navbar() {
   };
 
   const navLinks = [
-    { name: "Home", path: "#home" },
-    { name: "About", path: "#about" },
+    // { name: "Home", path: "#home" },
+    { name: "About", path: "/about" },
     {
       name: "Services",
       path: "/services",
@@ -103,9 +103,9 @@ export default function Navbar() {
                   <Mail className="w-3 h-3 text-brand-orange" />
                   info@ananyataxco.com
                 </a>
-                <a href="tel:+13318404241" className="flex items-center gap-1.5 hover:text-brand-orange transition-colors">
+                <a href="tel:+13348404241" className="flex items-center gap-1.5 hover:text-brand-orange transition-colors">
                   <Phone className="w-3 h-3 text-brand-orange" />
-                  +1 (331) 840-4241
+                  +1 (334) 840-4241
                 </a>
               </div>
               <div className="flex items-center gap-4">

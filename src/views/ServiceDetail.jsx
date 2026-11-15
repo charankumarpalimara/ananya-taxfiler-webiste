@@ -53,16 +53,16 @@ export default function ServiceDetail() {
     window.scrollTo(0, 0);
   }, [serviceId]);
 
-  const seoTitle = service 
-    ? `${service.title} | Ananya Tax Co` 
+  const seoTitle = service
+    ? `${service.title} | Ananya Tax Co`
     : "Service Details | Ananya Tax Co";
-  
-  const seoDescription = service 
-    ? service.shortDesc || service.longDesc?.slice(0, 160) 
+
+  const seoDescription = service
+    ? service.shortDesc || service.longDesc?.slice(0, 160)
     : "Professional tax, bookkeeping & payroll services by licensed CPAs at Ananya Tax Co.";
 
-  const seoKeywords = (serviceId && serviceKeywordsMap[serviceId]) 
-    ? serviceKeywordsMap[serviceId] 
+  const seoKeywords = (serviceId && serviceKeywordsMap[serviceId])
+    ? serviceKeywordsMap[serviceId]
     : "CPA accounting services, tax preparation, bookkeeping, payroll, financial consulting";
 
   if (!service) {
@@ -87,10 +87,10 @@ export default function ServiceDetail() {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] font-sans">
-      <SEO 
-        title={seoTitle} 
-        description={seoDescription} 
-        keywords={seoKeywords} 
+      <SEO
+        title={seoTitle}
+        description={seoDescription}
+        keywords={seoKeywords}
       />
 
       {/* ── HERO BANNER ────────────────────────────────────────── */}
@@ -169,11 +169,11 @@ export default function ServiceDetail() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href="tel:+13318404241"
+                  href="tel:+13348404241"
                   className="px-7 py-4 rounded-2xl bg-white hover:bg-brand-primary/5 border border-brand-primary/20 text-brand-primary font-semibold text-sm transition-all flex items-center gap-2.5 font-heading tracking-wide shadow-xs"
                 >
                   <Phone className="w-4 h-4 text-brand-accent" />
-                  Call +1 (331) 840-4241
+                  Call +1 (334) 840-4241
                 </a>
               </div>
             </div>
@@ -426,11 +426,11 @@ export default function ServiceDetail() {
                   <ArrowRight className="w-5 h-5 text-brand-accent" />
                 </Link>
                 <a
-                  href="tel:+13318404241"
+                  href="tel:+13348404241"
                   className="bg-white text-brand-primary font-semibold px-8 py-4 rounded-2xl shadow-lg hover:bg-slate-50 transition-all font-heading text-sm sm:text-base flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-brand-accent" />
-                  Call +1 (331) 840-4241
+                  Call +1 (334) 840-4241
                 </a>
               </div>
             </div>

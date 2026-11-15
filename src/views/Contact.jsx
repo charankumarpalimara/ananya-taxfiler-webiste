@@ -87,7 +87,13 @@ const STEPS = [
 export default function Contact() {
   const today = new Date();
   const [currentStep, setCurrentStep] = useState(1);
-  const [selectedDate, setSelectedDate] = useState(today);
+  const [selectedDate, setSelectedDate] = useState(() => {
+    const d = new Date();
+    if (d.getDay() === 0) {
+      d.setDate(d.getDate() + 1); // Skip Sunday, default to Monday
+    }
+    return d;
+  });
   const [isDateConfirmed, setIsDateConfirmed] = useState(false); // Controls hiding the calendar
   const [selectedTime, setSelectedTime] = useState("08:00 AM - 11:00 AM CST");
   const [calendarDate, setCalendarDate] = useState(new Date(today.getFullYear(), today.getMonth(), 1));
@@ -124,7 +130,11 @@ export default function Contact() {
   // Step 1 Validation
   const validateStep1 = () => {
     const errs = {};
-    if (!selectedDate) errs.date = "Please select a date from the calendar";
+    if (!selectedDate) {
+      errs.date = "Please select a date from the calendar";
+    } else if (selectedDate.getDay() === 0) {
+      errs.date = "Sundays are closed. Please choose another date";
+    }
     if (!selectedTime) errs.time = "Please choose a time slot";
     setErrors(errs);
     return Object.keys(errs).length === 0;
@@ -584,10 +594,12 @@ export default function Contact() {
 
                             {/* Weekday Labels */}
                             <div className="grid grid-cols-7 gap-1 text-center mb-1.5">
-                              {dayNames.map((d) => (
+                              {dayNames.map((d, i) => (
                                 <div
                                   key={d}
-                                  className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 py-0.5"
+                                  className={`text-[10px] font-semibold uppercase tracking-wider py-0.5 ${
+                                    i === 0 ? "text-rose-400" : "text-slate-400"
+                                  }`}
                                 >
                                   {d}
                                 </div>
@@ -600,25 +612,29 @@ export default function Contact() {
                                 const isSelected = isSameDay(item.date, selectedDate);
                                 const isToday = isSameDay(item.date, today);
                                 const past = isPastDate(item.date);
+                                const isSunday = item.date.getDay() === 0;
+                                const isBlocked = past || isSunday;
 
                                 return (
                                   <button
                                     type="button"
                                     key={idx}
-                                    disabled={past}
+                                    disabled={isBlocked}
                                     onClick={() => {
+                                      if (isBlocked) return;
                                       setSelectedDate(item.date);
                                       setIsDateConfirmed(true); // Automatically hide calendar & show time slots!
                                       if (errors.date) setErrors((prev) => ({ ...prev, date: "" }));
                                     }}
-                                    className={`w-8 h-8 sm:w-9 sm:h-9 mx-auto rounded-lg text-xs font-semibold transition-all duration-150 flex items-center justify-center cursor-pointer ${past
+                                    title={isSunday ? "Closed on Sundays" : undefined}
+                                    className={`w-8 h-8 sm:w-9 sm:h-9 mx-auto rounded-lg text-xs font-semibold transition-all duration-150 flex items-center justify-center ${isBlocked
                                       ? "text-slate-300 opacity-30 cursor-not-allowed pointer-events-none"
                                       : isSelected
-                                        ? "bg-brand-primary text-white shadow-sm shadow-brand-primary/30 font-semibold scale-105"
+                                        ? "bg-brand-primary text-white shadow-sm shadow-brand-primary/30 font-semibold scale-105 cursor-pointer"
                                         : isToday
-                                          ? "bg-brand-primary/10 text-brand-primary border border-brand-primary/30 font-semibold"
+                                          ? "bg-brand-primary/10 text-brand-primary border border-brand-primary/30 font-semibold cursor-pointer"
                                           : item.currentMonth
-                                            ? "text-slate-700 hover:bg-white hover:shadow-xs"
+                                            ? "text-slate-700 hover:bg-white hover:shadow-xs cursor-pointer"
                                             : "text-slate-300 pointer-events-none"
                                       }`}
                                   >
@@ -630,7 +646,7 @@ export default function Contact() {
                           </div>
 
                           <p className="text-center text-[11px] text-text-light font-sans">
-                            👆 Click any available date to proceed directly to time slots.
+                            👆 Click any available date to proceed directly to time slots (Closed on Sundays).
                           </p>
 
                           {errors.date && (
@@ -1083,12 +1099,12 @@ export default function Contact() {
 
                 {/* Team Tagline & Description */}
                 <div className="mb-4">
-                  <div className="flex items-center gap-2 mb-1">
+                  {/* <div className="flex items-center gap-2 mb-1">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
                     <h3 className="text-base font-medium text-brand-purple font-heading">
                       Certified &amp; Texas-Licensed CPAs
                     </h3>
-                  </div>
+                  </div> */}
                   <p className="text-text-mid text-xs leading-relaxed font-sans">
                     Work directly with credentialed tax authorities. We optimize business deductions, manage IRS communications, and structure forward-looking wealth strategies.
                   </p>
@@ -1097,7 +1113,7 @@ export default function Contact() {
                 {/* Direct Contact Links */}
                 <div className="grid sm:grid-cols-2 gap-2.5 pt-3.5 border-t border-slate-100">
                   <a
-                    href="tel:+13318404241"
+                    href="tel:+13348404241"
                     className="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-primary/5 hover:border-brand-primary/30 border border-slate-200/80 transition-all group/call"
                   >
                     <div className="w-8 h-8 rounded-lg bg-brand-primary/10 text-brand-primary flex items-center justify-center shrink-0 group-hover/call:bg-brand-primary group-hover/call:text-white transition-colors">
@@ -1105,7 +1121,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="text-[9px] font-semibold uppercase tracking-wider text-slate-400">Direct Phone</p>
-                      <p className="text-xs font-semibold text-brand-purple">+1 (331) 840-4241</p>
+                      <p className="text-xs font-semibold text-brand-purple">+1 (334) 840-4241</p>
                     </div>
                   </a>
 

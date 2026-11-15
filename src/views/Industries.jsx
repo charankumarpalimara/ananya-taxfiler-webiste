@@ -21,6 +21,21 @@ import { useRegisterModal } from "../context/RegisterModalContext";
 
 export const industriesData = [
   {
+    id: "restaurants-hotels",
+    title: "Restaurants & Hotels",
+    subtitle: "Fine Dining, Fast Casual, Franchise Outlets, & Hospitality",
+    badge: "Food & Hospitality",
+    icon: Utensils,
+    image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
+    description: "Daily POS automated integration, tip allocation reporting, FICA tip credit claims, and food COGS margin optimization.",
+    services: [
+      "Toast / Square POS Daily Automated Sync",
+      "Federal FICA Tip Tax Credit Claims",
+      "Weekly Food & Beverage COGS Margins",
+      "Hourly Payroll & Tip Pooling Automation"
+    ]
+  },
+  {
     id: "healthcare",
     title: "Healthcare & Medical Practices",
     subtitle: "Physicians, Dental Clinics, Private Practices, & Specialists",
@@ -50,21 +65,7 @@ export const industriesData = [
       "RSU / ISO Stock Option Tax Filings"
     ]
   },
-  {
-    id: "restaurants-hotels",
-    title: "Restaurants & Hotels",
-    subtitle: "Fine Dining, Fast Casual, Franchise Outlets, & Hospitality",
-    badge: "Food & Hospitality",
-    icon: Utensils,
-    image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
-    description: "Daily POS automated integration, tip allocation reporting, FICA tip credit claims, and food COGS margin optimization.",
-    services: [
-      "Toast / Square POS Daily Automated Sync",
-      "Federal FICA Tip Tax Credit Claims",
-      "Weekly Food & Beverage COGS Margins",
-      "Hourly Payroll & Tip Pooling Automation"
-    ]
-  },
+
   {
     id: "startups",
     title: "Startups & High-Growth",
@@ -106,7 +107,7 @@ export default function Industries() {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] pt-24 pb-20 font-sans">
-      <SEO 
+      <SEO
         title="Industry-Specific Accounting & Tax Solutions | Ananya Tax Co"
         description="Specialized accounting, tax strategy, and bookkeeping tailored for real estate, healthcare, e-commerce, technology, and retail industries."
         keywords="industry specific accounting, real estate CPA tax, healthcare accounting firm, e-commerce tax services, tech startup tax advisory, retail bookkeeping, specialized tax strategy"
@@ -255,11 +256,11 @@ export default function Industries() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="tel:+13318404241"
+              href="tel:+13348404241"
               className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs transition-all flex items-center gap-2 font-heading tracking-wide"
             >
               <Phone className="w-4 h-4 text-brand-accent" />
-              Call +1 (331) 840-4241
+              Call +1 (334) 840-4241
             </a>
           </div>
         </div>

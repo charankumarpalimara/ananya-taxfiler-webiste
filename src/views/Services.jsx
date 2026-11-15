@@ -373,7 +373,7 @@ export default function Services() {
                 {/* Direct Contact Pills */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
                   <a
-                    href="tel:+13318404241"
+                    href="tel:+13348404241"
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white border border-amber-200/80 hover:border-brand-accent shadow-xs hover:shadow-md transition-all group"
                   >
                     <div className="w-10 h-10 rounded-xl bg-amber-500/10 text-brand-accent flex items-center justify-center shrink-0 group-hover:bg-brand-accent group-hover:text-white transition-colors">
@@ -382,7 +382,7 @@ export default function Services() {
                     <div>
                       <div className="text-[10px] uppercase tracking-wider font-semibold text-text-light">Direct Phone</div>
                       <div className="text-xs font-semibold text-brand-primary group-hover:text-brand-accent transition-colors">
-                        +1 (331) 840-4241
+                        +1 (334) 840-4241
                       </div>
                     </div>
                   </a>
@@ -413,11 +413,11 @@ export default function Services() {
                   Book Free Consultation Today
                 </Link>
                 <a
-                  href="tel:+13318404241"
+                  href="tel:+13348404241"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-brand-primary/5 border border-brand-primary/20 text-brand-primary text-sm font-semibold font-heading transition-colors shadow-xs"
                 >
                   <Phone className="w-4 h-4 text-brand-accent" />
-                  <span>Call +1 (331) 840-4241</span>
+                  <span>Call +1 (334) 840-4241</span>
                 </a>
               </div>
             </div>
@@ -498,11 +498,11 @@ export default function Services() {
               <ArrowRight className="w-5 h-5 text-brand-accent" />
             </Link>
             <a
-              href="tel:+13318404241"
+              href="tel:+13348404241"
               className="bg-white text-brand-primary font-semibold px-9 py-4 rounded-2xl shadow-lg hover:bg-slate-50 transition-all font-heading text-sm sm:text-base flex items-center gap-2"
             >
               <Phone className="w-4 h-4 text-brand-accent" />
-              Call +1 (331) 840-4241
+              Call +1 (334) 840-4241
             </a>
           </div>
         </div>

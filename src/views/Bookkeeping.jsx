@@ -163,12 +163,12 @@ export default function Bookkeeping() {
               </div>
             </motion.div>
 
-            {/* Right Interactive Financial Command Center (5 cols on lg) */}
+            {/* Right Interactive Financial Command Center (5 cols on lg, hidden on mobile) */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="lg:col-span-5 relative"
+              className="hidden lg:block lg:col-span-5 relative"
             >
               {/* Dashboard Container */}
               <div className="bg-white border border-[#DCE6F2] rounded-3xl p-6 sm:p-7 shadow-2xl shadow-brand-primary/10 relative overflow-hidden">
@@ -463,11 +463,11 @@ export default function Bookkeeping() {
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 <a
-                  href="tel:+13318404241"
+                  href="tel:+13348404241"
                   className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl backdrop-blur-md transition-all shadow-sm active:scale-95"
                 >
                   <Phone className="w-4 h-4 mr-2 text-brand-accent" />
-                  Call: +1 (331) 840-4241
+                  Call: +1 (334) 840-4241
                 </a>
               </div>
 

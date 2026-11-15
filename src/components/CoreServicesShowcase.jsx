@@ -304,7 +304,7 @@ export default function CoreServicesShowcase() {
                     <div>
                       <div className="text-[10px] uppercase tracking-wider font-semibold text-slate-400">Direct Phone</div>
                       <div className="text-xs font-semibold text-white group-hover:text-brand-orange transition-colors">
-                        +1 (331) 840-4241
+                        +1 (333) 840-4241
                       </div>
                     </div>
                   </a>

@@ -10,7 +10,7 @@ const contactInfo = [
   {
     icon: <Phone className="w-5 h-5" />,
     label: "Direct Phone",
-    value: "+1 (331) 840-4241",
+    value: "+1 (334) 840-4241",
     href: "tel:+13318404241",
   },
   {

@@ -151,16 +151,16 @@ export default function Features() {
                 </h3>
 
                 {/* Card Description */}
-                <p className="text-text-mid text-sm sm:text-base leading-relaxed font-sans mb-6">
+                <p className="text-text-mid text-sm sm:text-base leading-relaxed font-sans mb-2">
                   {feature.description}
                 </p>
               </div>
 
               {/* Bottom Row: Feature Perk */}
-              <div className="pt-4 border-t border-[#DCE6F2] flex items-center gap-2 text-xs font-semibold text-text-dark font-sans">
+              {/* <div className="pt-4 border-t border-[#DCE6F2] flex items-center gap-2 text-xs font-semibold text-text-dark font-sans">
                 <CheckCircle2 className="w-3.5 h-3.5 text-brand-accent shrink-0" />
                 <span>{feature.perk}</span>
-              </div>
+              </div> */}
             </motion.div>
           ))}
         </div>
