@@ -33,7 +33,7 @@ export default function SideBar() {
 
         {/* Contact info tools */}
         <a
-          href="tel:+13318404241"
+          href="tel:+13348404241"
           className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange hover:bg-brand-orange hover:text-white transition-all hover:scale-105"
           title="Call Us"
         >

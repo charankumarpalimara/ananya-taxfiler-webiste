@@ -522,7 +522,7 @@ export default function Contact() {
                           Book Another Appointment
                         </button>
                         <a
-                          href="tel:+13318404241"
+                          href="tel:+13348404241"
                           className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-semibold text-xs hover:bg-slate-200 transition-all text-center"
                         >
                           Call Us Directly
@@ -597,9 +597,8 @@ export default function Contact() {
                               {dayNames.map((d, i) => (
                                 <div
                                   key={d}
-                                  className={`text-[10px] font-semibold uppercase tracking-wider py-0.5 ${
-                                    i === 0 ? "text-rose-400" : "text-slate-400"
-                                  }`}
+                                  className={`text-[10px] font-semibold uppercase tracking-wider py-0.5 ${i === 0 ? "text-rose-400" : "text-slate-400"
+                                    }`}
                                 >
                                   {d}
                                 </div>
