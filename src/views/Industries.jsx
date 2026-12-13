@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { motion } from "framer-motion";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import {
   Sparkles,
@@ -223,7 +223,7 @@ export default function Industries() {
                 {/* Compact Card Action Footer */}
                 <div className="px-6 py-4 bg-[#F8FAFC] border-t border-slate-200/60 flex items-center justify-between gap-3">
                   <Link
-                    href="/contact"
+                    to="/contact"
                     className="w-full btn-orange text-xs font-semibold py-2.5 rounded-xl cursor-pointer flex items-center justify-center gap-2 font-heading shadow-xs tracking-wide"
                   >
                     Consult Industry CPA
@@ -249,7 +249,7 @@ export default function Industries() {
 
           <div className="flex flex-wrap items-center justify-center gap-4 relative z-10">
             <Link
-              href="/contact"
+              to="/contact"
               className="btn-orange text-xs font-semibold !px-6 !py-3 rounded-xl shadow-lg flex items-center gap-2 font-heading cursor-pointer tracking-wide"
             >
               Get Custom Consultation

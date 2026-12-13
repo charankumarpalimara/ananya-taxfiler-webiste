@@ -1,7 +1,6 @@
 "use client";
 
-import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { Link, useNavigate } from "react-router-dom";
 import { 
   LayoutDashboard, User, ShieldCheck, FileText, UploadCloud, Calendar, 
   Share2, Clock, DollarSign, FileCheck, Bell, Headset, LogOut, X, ChevronRight, Briefcase
@@ -15,11 +14,11 @@ export default function UserDashboardSidebar({
   setIsMobileOpen 
 }) {
   const { user, logout } = useAuth();
-  const router = useRouter();
+  const navigate = useNavigate();
 
   const handleSignOut = () => {
     logout();
-    router.push("/");
+    navigate("/");
   };
 
   const navGroups = [
@@ -73,7 +72,7 @@ export default function UserDashboardSidebar({
         {/* Top Header & Branding */}
         <div>
           <div className="p-5 border-b border-slate-100 flex items-center justify-between sticky top-0 bg-white z-10">
-            <Link href="/" className="flex items-center gap-3 group">
+            <Link to="/" className="flex items-center gap-3 group">
               <img
                 src="/latest-logo.jpeg"
                 alt="Ananya Tax Co Logo"

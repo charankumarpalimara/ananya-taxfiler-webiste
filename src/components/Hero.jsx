@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import { ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
 
 export default function Hero() {
@@ -42,7 +42,7 @@ export default function Hero() {
 
             <div>
               <Link
-                href="/contact"
+                to="/contact"
                 className="inline-flex items-center justify-center px-7 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-semibold text-brand-primary bg-[#F5B838] hover:bg-[#F5A623] active:scale-[0.98] transition-all duration-300 rounded-xl shadow-lg shadow-amber-500/25 hover:shadow-xl hover:scale-[1.02] cursor-pointer group"
               >
                 <span>Schedule a Consultation</span>
@@ -89,7 +89,7 @@ export default function Hero() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
               <Link
-                href="/contact"
+                to="/contact"
                 className="btn-primary"
               >
                 Schedule Appointment

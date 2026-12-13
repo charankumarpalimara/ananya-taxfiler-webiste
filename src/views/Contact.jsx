@@ -185,7 +185,7 @@ export default function Contact() {
 
   // Direct Frontend Dispatch to Official Mail
   const NOTIFICATION_EMAIL = "Info@ananyataxco.com";
-  const GOOGLE_SHEET_WEBHOOK_URL = process.env.NEXT_PUBLIC_GOOGLE_SHEET_WEBHOOK_URL || "";
+  const GOOGLE_SHEET_WEBHOOK_URL = import.meta.env.VITE_GOOGLE_SHEET_WEBHOOK_URL || "";
 
   const handleFinalSubmit = async (e) => {
     e.preventDefault();

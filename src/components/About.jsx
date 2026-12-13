@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Sparkles, ArrowRight, TrendingUp } from "lucide-react";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 
 export default function About() {
   const stats = [
@@ -98,7 +98,7 @@ export default function About() {
             {/* Dynamic CTA Button */}
             <div>
               <Link
-                href="/contact"
+                to="/contact"
                 className="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-brand-accent via-brand-secondary to-brand-primary bg-[length:200%_auto] hover:bg-right transition-all duration-500 rounded-xl shadow-lg shadow-brand-accent/25 hover:shadow-brand-secondary/35 hover:scale-[1.02] active:scale-[0.98] group cursor-pointer"
               >
                 <span>Schedule a Consultation</span>

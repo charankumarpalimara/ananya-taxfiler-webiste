@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   FileText,
@@ -228,7 +228,7 @@ export default function CoreServicesShowcase() {
                 {/* Bottom CTA Action */}
                 <div className="pt-2">
                   <Link
-                    href={service.route}
+                    to={service.route}
                     className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-primary/5 hover:bg-gradient-to-r hover:from-brand-accent hover:to-brand-gold-dark text-brand-primary hover:text-white border border-brand-primary/10 hover:border-transparent text-xs font-semibold font-heading uppercase tracking-wider transition-all duration-200 group-hover:shadow-md"
                   >
                     <span>View Service Scope</span>
@@ -329,13 +329,13 @@ export default function CoreServicesShowcase() {
           
               <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-slate-800">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="btn-orange !py-3.5 !px-8 text-sm font-semibold rounded-2xl shadow-xl shadow-brand-orange/20 cursor-pointer"
                 >
                   Book Your Free Consultation Today
                 </Link>
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm font-semibold font-heading transition-colors"
                 >
                   <span>Schedule Online Appointment</span>

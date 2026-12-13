@@ -1,7 +1,6 @@
 "use client";
 
-import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import {
   Mail,
   Phone,
@@ -20,8 +19,8 @@ import {
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
-  const router = useRouter();
-  const pathname = usePathname();
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
 
   if (pathname?.startsWith("/dashboard")) {
     return null;
@@ -32,7 +31,7 @@ export default function Footer() {
       e.preventDefault();
       const targetId = path.replace("/", "");
       if (pathname !== "/") {
-        router.push("/" + targetId);
+        navigate("/" + targetId);
         setTimeout(() => {
           document.querySelector(targetId)?.scrollIntoView({ behavior: "smooth" });
         }, 100);
@@ -108,7 +107,7 @@ export default function Footer() {
 
             <div className="flex justify-center">
               <Link
-                href="/contact"
+                to="/contact"
                 className="inline-flex items-center justify-center px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-semibold text-brand-primary bg-[#F5B838] hover:bg-[#F5A623] active:scale-[0.98] transition-all duration-300 rounded-xl shadow-lg shadow-amber-500/25 hover:shadow-xl hover:scale-[1.02] cursor-pointer group"
                 title="Get a Free Consultation Today | Ananya Tax Co"
               >
@@ -134,7 +133,7 @@ export default function Footer() {
 
             {/* Brand Col (5 cols on lg) */}
             <div className="lg:col-span-4">
-              <Link href="/" className="inline-flex items-center gap-3 mb-5 group">
+              <Link to="/" className="inline-flex items-center gap-3 mb-5 group">
                 <img
                   src="/logo.webp"
                   alt="Ananya Tax Co Logo"
@@ -190,7 +189,7 @@ export default function Footer() {
                   return (
                     <li key={link.name}>
                       <Link
-                        href={link.path}
+                        to={link.path}
                         className="group flex items-center gap-3 p-2 -ml-2 rounded-xl hover:bg-amber-500/10 transition-all text-text-mid hover:text-brand-primary text-sm font-sans"
                       >
                         <div className="w-7 h-7 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-200 shrink-0">
@@ -229,7 +228,7 @@ export default function Footer() {
                         </a>
                       ) : (
                         <Link
-                          href={link.path}
+                          to={link.path}
                           className="group flex items-center gap-3 p-2 -ml-2 rounded-xl hover:bg-amber-500/10 transition-all text-text-mid hover:text-brand-primary text-sm font-sans"
                         >
                           <div className="w-7 h-7 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-200 shrink-0">

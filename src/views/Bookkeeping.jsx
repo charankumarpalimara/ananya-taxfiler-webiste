@@ -22,7 +22,7 @@ import {
   Calendar,
   Star
 } from "lucide-react";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 
 const features = [
   {
@@ -130,7 +130,7 @@ export default function Bookkeeping() {
               {/* CTAs */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-brand-accent to-brand-green-dark hover:from-brand-green-light hover:to-brand-accent rounded-xl shadow-lg shadow-brand-accent/25 hover:shadow-xl transition-all duration-300 cursor-pointer group active:scale-95"
                 >
                   Schedule Free Bookkeeping Review
@@ -455,7 +455,7 @@ export default function Bookkeeping() {
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-brand-accent to-brand-green-dark hover:from-brand-green-light hover:to-brand-accent rounded-xl shadow-lg shadow-brand-accent/30 hover:shadow-xl transition-all duration-300 cursor-pointer group active:scale-95"
                 >
                   <Calendar className="w-5 h-5 mr-2" />

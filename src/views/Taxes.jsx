@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, FileText, Calculator, ShieldCheck, Lightbulb, Clock, BookOpen, Users, Star, CheckCircle2, Sparkles, Check, Filter } from "lucide-react";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 
 const categories = ["All Solutions", "Preparation & Filing", "Strategy & Planning", "Resolution & Defense"];
@@ -147,7 +147,7 @@ export default function Taxes() {
 
               <div className="flex flex-wrap gap-4 pt-2">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="inline-flex items-center justify-center px-7 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-primary via-brand-secondary to-brand-accent hover:shadow-xl hover:shadow-brand-secondary/25 hover:scale-105 active:scale-95 transition-all group shadow-md"
                 >
                   <span>Book Free Consultation</span>
@@ -384,7 +384,7 @@ export default function Taxes() {
             </p>
             <div className="relative z-10 flex items-center justify-center">
               <Link
-                href="/contact"
+                to="/contact"
                 className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-semibold text-brand-purple bg-white hover:bg-[#F7FAFC] transition-all shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 group text-sm sm:text-base"
               >
                 <span>Get a Free Consultation Today</span>

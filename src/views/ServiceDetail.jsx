@@ -1,7 +1,6 @@
 "use client";
 
-import { useParams, useRouter } from "next/navigation";
-import Link from "next/link";
+import { useParams, useNavigate, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import SEO from "../components/SEO";
 import {
@@ -39,7 +38,7 @@ const serviceKeywordsMap = {
 export default function ServiceDetail() {
   const params = useParams();
   const serviceId = params?.serviceId;
-  const router = useRouter();
+  const navigate = useNavigate();
   const { openRegisterModal } = useRegisterModal();
 
   const service = servicesData.find((s) => s.id === serviceId) ||
@@ -75,7 +74,7 @@ export default function ServiceDetail() {
           <p className="text-text-mid text-sm mb-6">
             The service page you are looking for does not exist or has been moved.
           </p>
-          <Link href="/services" className="btn-primary">
+          <Link to="/services" className="btn-primary">
             Back to All Services
           </Link>
         </div>
@@ -106,7 +105,7 @@ export default function ServiceDetail() {
           {/* Breadcrumb Navigation */}
           <div className="flex items-center gap-2 text-xs font-semibold text-text-light mb-6 font-heading">
             <Link
-              href="/services"
+              to="/services"
               className="inline-flex items-center gap-1.5 hover:text-brand-accent transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
@@ -162,7 +161,7 @@ export default function ServiceDetail() {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-4">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="btn-primary text-sm font-semibold !px-8 !py-4 rounded-2xl shadow-xl shadow-brand-accent/25 flex items-center gap-2.5 cursor-pointer font-heading tracking-wide"
                 >
                   Book Free Consultation
@@ -307,7 +306,7 @@ export default function ServiceDetail() {
 
                     {/* Action Button */}
                     <Link
-                      href="/contact"
+                      to="/contact"
                       className="w-full btn-orange text-xs sm:text-sm font-semibold py-3 rounded-xl cursor-pointer flex items-center justify-center gap-2 font-heading shadow-sm tracking-wide"
                     >
                       Start {sub.title}
@@ -419,7 +418,7 @@ export default function ServiceDetail() {
               </p>
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="bg-white text-brand-primary font-semibold px-8 py-4 rounded-2xl shadow-xl hover:bg-amber-50 transition-all cursor-pointer font-heading text-sm sm:text-base flex items-center gap-2"
                 >
                   Book Free Consultation

@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { Link, useNavigate } from "react-router-dom";
 import { 
   ShieldCheck, LogOut, User, FileText, Phone, Home, 
   ChevronDown, LayoutDashboard, Lock
@@ -11,12 +10,12 @@ import { useAuth } from "../context/AuthContext";
 
 export default function UserDashboardNavbar({ activeTab, setActiveTab }) {
   const { user, logout } = useAuth();
-  const router = useRouter();
+  const navigate = useNavigate();
   const [showProfileMenu, setShowProfileMenu] = useState(false);
 
   const handleSignOut = () => {
     logout();
-    router.push("/");
+    navigate("/");
   };
 
   const displayName = user?.fullName || user?.name || "Client Portal";
@@ -28,7 +27,7 @@ export default function UserDashboardNavbar({ activeTab, setActiveTab }) {
 
           {/* Logo & Portal Branding */}
           <div className="flex items-center gap-3">
-            <Link href="/" className="flex items-center gap-2.5 group">
+            <Link to="/" className="flex items-center gap-2.5 group">
               <img
                 src="/latest-logo.jpeg"
                 alt="Ananya Tax Co Logo"
@@ -77,7 +76,7 @@ export default function UserDashboardNavbar({ activeTab, setActiveTab }) {
             </button>
 
             <Link
-              href="/contact"
+              to="/contact"
               className="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition-all flex items-center gap-2"
             >
               <Phone className="w-4 h-4" />

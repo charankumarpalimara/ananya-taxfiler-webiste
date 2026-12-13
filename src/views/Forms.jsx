@@ -20,7 +20,7 @@ import {
   ChevronDown,
   ChevronUp
 } from "lucide-react";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 
 const formsList = [
   {
@@ -441,7 +441,7 @@ export default function Forms() {
             </div>
             <div className="relative z-10 shrink-0">
               <Link
-                href="/contact"
+                to="/contact"
                 className="inline-flex items-center justify-center px-7 py-3.5 rounded-xl font-semibold text-brand-dark bg-white hover:bg-[#F7FAFC] transition-all shadow-xl hover:scale-105 active:scale-95 group text-sm font-heading"
               >
                 <span>Consult Our Specialists</span>

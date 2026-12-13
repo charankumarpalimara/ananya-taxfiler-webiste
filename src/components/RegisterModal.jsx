@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, User, Mail, Phone, Lock, Eye, EyeOff, CheckCircle2, LogIn } from "lucide-react";
 import { createRegistration, loginUser } from "../services/api";
@@ -11,7 +11,7 @@ import { useAuth } from "../context/AuthContext";
 export default function RegisterModal() {
   const { isOpen, closeRegisterModal, modalStep, setModalStep, initialMode } = useRegisterModal();
   const { login } = useAuth();
-  const router = useRouter();
+  const navigate = useNavigate();
 
   const [authMode, setAuthMode] = useState("register"); // 'register' | 'login'
 
@@ -149,7 +149,7 @@ export default function RegisterModal() {
           closeRegisterModal();
           setLoginSuccess(false);
           setModalStep(1);
-          router.push("/dashboard");
+          navigate("/dashboard");
         }, 1200);
       } else {
         setLoginError(res.message || "Invalid email or password.");

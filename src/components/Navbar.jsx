@@ -1,8 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import { Menu, X, ArrowRight, Mail, Phone, ChevronDown, ChevronRight, ChevronLeft, User, LogOut } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useRegisterModal } from "../context/RegisterModalContext";
@@ -14,8 +13,8 @@ export default function Navbar() {
   const [openDropdown, setOpenDropdown] = useState(null);
   const { openRegisterModal } = useRegisterModal();
   const { isAuthenticated, logout } = useAuth();
-  const router = useRouter();
-  const pathname = usePathname();
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -38,7 +37,7 @@ export default function Navbar() {
     setIsMobileMenuOpen(false);
     if (path.startsWith("#")) {
       if (pathname !== "/") {
-        router.push("/" + path);
+        navigate("/" + path);
       } else {
         document.querySelector(path)?.scrollIntoView({ behavior: "smooth" });
       }
@@ -46,7 +45,7 @@ export default function Navbar() {
       const [basePath, hash] = path.split("#");
       const targetPath = basePath || "/";
       if (pathname !== targetPath) {
-        router.push(path);
+        navigate(path);
       } else {
         const elem = document.getElementById(hash);
         if (elem) {
@@ -56,7 +55,7 @@ export default function Navbar() {
         }
       }
     } else {
-      router.push(path);
+      navigate(path);
       window.scrollTo(0, 0);
     }
   };
@@ -204,7 +203,7 @@ export default function Navbar() {
                 <>
                   <button
                     type="button"
-                    onClick={() => router.push("/dashboard")}
+                    onClick={() => navigate("/dashboard")}
                     className="px-4 py-2 bg-brand-purple text-white font-semibold rounded-xl text-xs sm:text-sm shadow-md hover:bg-brand-purple-light transition-all flex items-center gap-2 cursor-pointer"
                   >
                     <User className="w-4 h-4 text-brand-orange" />
@@ -301,7 +300,7 @@ export default function Navbar() {
                       type="button"
                       onClick={() => {
                         setIsMobileMenuOpen(false);
-                        router.push("/dashboard");
+                        navigate("/dashboard");
                       }}
                       className="w-full bg-brand-purple text-white font-semibold py-3.5 rounded-2xl shadow-xl flex items-center justify-center gap-2 font-heading text-md cursor-pointer"
                     >

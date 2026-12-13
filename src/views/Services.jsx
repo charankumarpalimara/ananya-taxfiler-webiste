@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import {
   FileText,
@@ -301,14 +301,14 @@ export default function Services() {
                   {/* Card Action Footer */}
                   <div className="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-3">
                     <Link
-                      href={service.detailRoute || service.route}
+                      to={service.detailRoute || service.route}
                       className="text-xs font-semibold text-brand-primary hover:text-brand-accent flex items-center gap-1.5 transition-colors font-heading"
                     >
                       <span>Explore Scope</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
                     <Link
-                      href="/contact"
+                      to="/contact"
                       className="btn-orange text-xs !px-4 !py-2 font-semibold shadow-sm font-heading rounded-xl"
                     >
                       Book Consult
@@ -407,7 +407,7 @@ export default function Services() {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-amber-200/70">
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="btn-primary !py-3.5 !px-8 text-sm font-semibold rounded-2xl shadow-xl shadow-brand-accent/20 cursor-pointer"
                 >
                   Book Free Consultation Today
@@ -491,7 +491,7 @@ export default function Services() {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
-              href="/contact"
+              to="/contact"
               className="bg-brand-primary text-white font-semibold px-9 py-4 rounded-2xl shadow-xl hover:bg-brand-secondary transition-all cursor-pointer font-heading text-sm sm:text-base flex items-center gap-2"
             >
               Book Free Consultation
