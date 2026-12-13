@@ -10,7 +10,6 @@ lerna-debug.log*
 node_modules
 .next
 out
-dist
 dist-ssr
 greenco-frontend
 *.local
