@@ -1,4 +1,4 @@
-name: Deploy Admin Panel to VPS
+name: Deploy Ananya Taxco Website to VPS
 
 on:
   push:
@@ -10,12 +10,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: vaishnavi-admin-production
+  group: ananya-taxfiler-webiste-production
   cancel-in-progress: false
 
 jobs:
   deploy:
-    name: Build and Deploy Admin
+    name: Build and Deploy website
     runs-on: ubuntu-latest
 
     steps:

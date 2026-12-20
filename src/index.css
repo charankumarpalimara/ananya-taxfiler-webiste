@@ -156,6 +156,7 @@
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -164,4 +165,13 @@
 
 ::-webkit-scrollbar-thumb {
   @apply bg-brand-primary/20 rounded-full hover:bg-brand-primary/40 transition-colors;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
