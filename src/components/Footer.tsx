@@ -310,12 +310,16 @@ export default function Footer() {
             <p className="text-text-light text-xs font-sans text-center md:text-left">
               © {currentYear} <span className="text-brand-primary font-semibold">Ananya Tax Co</span>. All rights reserved.
             </p>
-            <div className="flex items-center gap-6 text-xs text-text-light font-sans">
-              <a href="#" className="hover:text-brand-accent transition-colors">Privacy Policy</a>
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-text-light font-sans">
+              <Link to="/privacy" className="hover:text-brand-accent transition-colors">Privacy Policy</Link>
               <span className="w-1 h-1 rounded-full bg-amber-300" />
-              <a href="#" className="hover:text-brand-accent transition-colors">Terms of Service</a>
+              <Link to="/terms" className="hover:text-brand-accent transition-colors">Terms &amp; Conditions</Link>
               <span className="w-1 h-1 rounded-full bg-amber-300" />
-              <a href="#" className="hover:text-brand-accent transition-colors">Security</a>
+              <Link to="/glba" className="hover:text-brand-accent transition-colors">GLBA Notice</Link>
+              <span className="w-1 h-1 rounded-full bg-amber-300" />
+              <Link to="/do-not-sell" className="hover:text-brand-accent transition-colors">Do Not Sell</Link>
+              <span className="w-1 h-1 rounded-full bg-amber-300" />
+              <Link to="/security" className="hover:text-brand-accent transition-colors">Security</Link>
             </div>
           </div>
 

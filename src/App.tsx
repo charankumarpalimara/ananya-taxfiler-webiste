@@ -12,6 +12,11 @@ import Forms from "./views/Forms";
 import Industries from "./views/Industries";
 import Contact from "./views/Contact";
 import UserDashboard from "./user-dashboard/UserDashboard";
+import PrivacyPolicy from "./views/policies/PrivacyPolicy";
+import TermsConditions from "./views/policies/TermsConditions";
+import GLBAPolicy from "./views/policies/GLBAPolicy";
+import DoNotSellPolicy from "./views/policies/DoNotSellPolicy";
+import SecurityPolicy from "./views/policies/SecurityPolicy";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -46,6 +51,11 @@ export default function App() {
         <Route path="/industries" element={<Industries />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/dashboard" element={<UserDashboard />} />
+        <Route path="/privacy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<TermsConditions />} />
+        <Route path="/glba" element={<GLBAPolicy />} />
+        <Route path="/do-not-sell" element={<DoNotSellPolicy />} />
+        <Route path="/security" element={<SecurityPolicy />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </ClientShell>
