@@ -47,12 +47,13 @@ jobs:
             cd /var/www/ananya-taxfiler-webiste
 
             echo "Pulling latest code..."
-            git pull --ff-only origin main
+            git fetch origin main
+            git reset --hard origin/main
 
             echo "Installing dependencies..."
             npm install --include=dev --no-audit --no-fund
 
-            echo "Building admin panel..."
+            echo "Building website..."
             npm run build
 
-            echo "Admin deployment successful!"
+            echo "Website deployment successful!"
