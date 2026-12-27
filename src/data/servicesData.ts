@@ -20,7 +20,7 @@ export const servicesData = [
     title: "Individual Tax Services",
     icon: User,
     badge: "Popular",
-    image: "/services/individual-tax.jpg",
+    image: "/service-images/individual-tax.jpg",
     shortDesc: "Complete Federal & State tax return preparation, itemized deduction optimization, and maximum refund guarantee for individuals.",
     longDesc: "Navigating personal tax returns can be overwhelming with constantly changing federal and state tax codes. Our licensed CPAs meticulously analyze your income sources, deductions, tax credits, and financial activities to ensure 100% IRS compliance while legally minimizing your tax liability.",
     subServices: [
@@ -144,7 +144,7 @@ export const servicesData = [
     title: "Business Tax Services",
     icon: Building2,
     badge: "Core Service",
-    image: "/services/business-tax.jpg",
+    image: "/service-images/business-tax.jpg",
     shortDesc: "Comprehensive business tax return filings for Sole Proprietorships, Partnerships, S-Corps, C-Corps, and multi-state entities.",
     longDesc: "Business tax returns require strategic planning and precision. We prepare corporate returns (Form 1120, 1120-S, 1065, Schedule C) while identifying industry-specific deductions, write-offs, depreciation schedules, and legal tax reduction strategies.",
     features: [
@@ -188,7 +188,7 @@ export const servicesData = [
     title: "Accounting & Bookkeeping",
     icon: BookOpen,
     badge: "Featured",
-    image: "/services/accounting-bookkeeping.jpg",
+    image: "/service-images/accounting-bookkeeping.jpg",
     shortDesc: "Full-service monthly bookkeeping, bank reconciliations, ledger categorization, and executive P&L and Balance Sheet financial reports.",
     longDesc: "Keep your financial engine running smoothly with accurate, audit-proof ledgers. We manage your chart of accounts, reconcile bank and credit card statements daily, and provide clear monthly financial reports to guide business growth.",
     features: [
@@ -230,7 +230,7 @@ export const servicesData = [
     title: "Payroll Services",
     icon: Receipt,
     badge: "Automated",
-    image: "/services/payroll-services.jpg",
+    image: "/service-images/payroll-services.jpg",
     shortDesc: "End-to-end payroll processing, automated direct deposits, employee tax withholdings, and quarterly/annual tax filings.",
     longDesc: "Eliminate payroll headaches with our automated, error-free payroll solution. We handle employee and contractor payouts, calculate federal/state tax withholdings, file quarterly Form 941s, and generate year-end W-2 and 1099 forms.",
     features: [
@@ -272,7 +272,7 @@ export const servicesData = [
     title: "IRS Audits & Compliance",
     icon: ShieldAlert,
     badge: "Protection",
-    image: "/services/irs-audits.jpg",
+    image: "/service-images/irs-audits.jpg",
     shortDesc: "Professional audit representation, IRS notices resolution, tax debt negotiations, penalty abatement, and compliance restoration.",
     longDesc: "Receiving an IRS notice or audit letter can be scary. Our licensed CPAs stand between you and the IRS, managing all correspondence, preparing required audit defense documentation, and negotiating settlements or penalty relief.",
     features: [
@@ -305,7 +305,7 @@ export const servicesData = [
     title: "Outsourcing Services",
     icon: Briefcase,
     badge: "Scalable",
-    image: "/services/outsourcing-services.jpg",
+    image: "/service-images/outsourcing-services.jpg",
     shortDesc: "Dedicated virtual CFO, outsourced accounting team, back-office bookkeeping, and custom financial operations management.",
     longDesc: "Scale your business operations without the high overhead of in-house finance staff. We provide plug-and-play fractional CFO services, finance department management, and operational accounting tailored to your workflow.",
     features: [
@@ -336,7 +336,7 @@ export const servicesData = [
     title: "Tax Strategy & Session",
     icon: TrendingUp,
     badge: "High ROI",
-    image: "/services/tax-strategy.jpg",
+    image: "/service-images/tax-strategy.jpg",
     shortDesc: "Proactive 1-on-1 tax planning sessions, legal tax minimization strategies, entity structure optimization, and wealth preservation.",
     longDesc: "Don't just file taxes—plan them proactively! Our strategic tax consultation sessions analyze your financial picture to uncover legal tax-saving loopholes, deduction strategies, and optimal corporate structuring ahead of year-end.",
     features: [
@@ -367,7 +367,7 @@ export const servicesData = [
     title: "Individual Specialized Services",
     icon: Sparkles,
     badge: "Bespoke",
-    image: "/services/individual-specialized.jpg",
+    image: "/service-images/individual-specialized.jpg",
     shortDesc: "Customized specialized tax solutions for high net worth individuals, foreign asset holders (FBAR/FATCA), ITIN applicants, W-4 tuning, and Form 4868 extensions.",
     longDesc: "Complex personal finances and specialized international & federal tax requirements demand dedicated expertise. We provide customized tax filing and advisory for foreign bank account reporting (FBAR & FATCA), ITIN applications (Form W-7), employee W-4 withholding optimization, Form 4868 tax extensions, real estate portfolios, and digital assets.",
     subServices: [
@@ -492,7 +492,7 @@ export const servicesData = [
     title: "Business Specialized Services",
     icon: Layers,
     badge: "Advanced",
-    image: "/services/business-specialized.jpg",
+    image: "/service-images/business-specialized.jpg",
     shortDesc: "Tailored business compliance and specialized tax solutions covering State Franchise Tax, Sales Tax filings, W-9 assistance, 1099-NEC & W-2 filings, and FinCEN BOIR reporting.",
     longDesc: "Navigating state and federal business compliance rules requires specialized CPA precision. We deliver turnkey business specialized filings including State Franchise Tax & Annual Reports, Multi-State Sales Tax returns, Contractor W-9 assistance, annual 1099-NEC & W-2 information returns, and mandatory FinCEN Beneficial Ownership Information Reporting (BOIR).",
     subServices: [
@@ -622,7 +622,7 @@ export const servicesData = [
     title: "Forms & LLC Registration",
     icon: FileCheck,
     badge: "Turnkey",
-    image: "/services/llc-registration.jpg",
+    image: "/service-images/llc-registration.jpg",
     shortDesc: "Comprehensive business formation and entity registration services covering Single-Member LLCs, S-Corporation elections, C-Corporations, and Trust & Non-Profit entity setups.",
     longDesc: "Launch your business or non-profit on rock-solid legal and tax foundation. We handle complete entity formation across all 50 U.S. states, including Articles of Organization / Incorporation, IRS EIN issuance, S-Corp election (Form 2553), 501(c)(3) non-profit tax exemption, C-Corp structuring, and custom Operating Agreements.",
     subServices: [
@@ -723,7 +723,7 @@ export const servicesData = [
     title: "Forms & LLC Reactivation",
     icon: RefreshCw,
     badge: "Restoration",
-    image: "/services/llc-reactivation.jpg",
+    image: "/service-images/llc-reactivation.jpg",
     shortDesc: "Reinstate administratively dissolved LLCs, clear backlogged annual reports, resolve state tax holds, and restore good standing.",
     longDesc: "If your LLC was administratively dissolved due to missed annual reports or unpaid state fees, we handle full restoration. We file delinquent returns, obtain tax clearance certificates, and bring your entity back into 100% legal good standing.",
     features: [
@@ -754,7 +754,7 @@ export const servicesData = [
     title: "Forms & LLC Closure",
     icon: FileX,
     badge: "Clean Exit",
-    image: "/services/llc-closure.jpg",
+    image: "/service-images/llc-closure.jpg",
     shortDesc: "Complete LLC dissolution filings, final business tax returns, state tax clearances, and complete liability release forms.",
     longDesc: "Closing a business properly is critical to prevent ongoing annual tax liabilities or personal legal exposure. We prepare and file official Articles of Dissolution, handle final IRS and state tax returns, and ensure a clean, audit-free shutdown.",
     features: [
